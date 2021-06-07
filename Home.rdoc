@@ -27,4 +27,5 @@ SELECT * FROM Test;
 GO
 
   
-The image has been pushed to docker hub: docker push vamsi1122/sqlimage:sql3
+The image has been pushed to docker hub: 
+docker push vamsi1122/sqlimage:sql3
